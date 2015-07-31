@@ -1,4 +1,4 @@
 #Welcome to the WikiSense for GitHub wiki!#
 
-* [How to](How to)
+* [How To Use](How To Use)
 * [Code Wiki](Wiki Index)
